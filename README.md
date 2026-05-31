@@ -51,6 +51,6 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
 - `TrayPopupWindow.xaml` / `TrayPopupWindow.xaml.cs` - tray popup UI
 - `installer.iss` - Inno Setup installer script
 
-## Open Source Status
+## License
 
-This repository is being prepared for public release. Before publishing, choose and add a license file, such as MIT, Apache-2.0, GPL-3.0, or another license that matches how you want others to use Shuz Audio.
+Shuz Audio is released under the MIT License. See `LICENSE` for details.
