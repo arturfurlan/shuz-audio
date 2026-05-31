@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>Shuz Audio</AssemblyName>
+    <RootNamespace>VelocivoSoundBooster</RootNamespace>
+    <Version>1.0.1</Version>
+    <Authors>Shuz Technologies</Authors>
+    <Company>Shuz Technologies</Company>
+    <Product>Shuz Audio</Product>
+    <Description>Professional audio amplification for Windows</Description>
+    <Copyright>© 2026 Shuz Audio - Developed by Shuz Technologies</Copyright>
+    <!-- Taskbar icon comes from the EXE embedded icon.
+         Use the intended taskbar icon from a stable path (not publish/). -->
+    <ApplicationIcon>shuzaudio-taskbar-2.ico</ApplicationIcon>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NAudio" Version="2.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="shuzaudio.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="shuzaudio-taskbar-2.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <None Include="shuzaudio-taskbar-2.ico" />
+  </ItemGroup>
+
+</Project>
+
+
